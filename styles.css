@@ -1,0 +1,39 @@
+#mainContainerSec {
+    width: 480px;
+    height: 480px;
+    border: 4px solid red;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+
+.grid-cell {
+    box-sizing: border-box;
+    width: 30px;
+    height: 30px;
+    background-color: pink;
+    border: 3px solid black;
+    
+}
+
+/* We can do the simple css hover too instead of the js logic
+.grid-cell:hover {
+    background-color: blue;
+}
+    */
+
+
+#gridBtn {
+    margin-bottom: 10px;
+    background-color: turquoise;
+    border: 0px;
+    border-radius: 4px;
+    font-weight: 700;
+    font-size: large;
+    text-align: center;
+    margin-left: 180px;
+    padding: 10px 10px;
+
+}
